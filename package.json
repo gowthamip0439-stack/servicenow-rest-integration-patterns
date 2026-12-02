@@ -1,0 +1,15 @@
+{
+  "name": "servicenow-rest-integration-patterns",
+  "version": "1.0.0",
+  "description": "Resilient REST integration patterns for ServiceNow: retries/backoff, pagination, transform-map style validation, idempotent reconciliation, and Scripted REST API examples.",
+  "main": "src/restClient.js",
+  "scripts": {
+    "test": "node --test",
+    "mock": "node src/mockHrServer.js",
+    "sync": "node src/syncJob.js --existing data/existing_users.json"
+  },
+  "engines": { "node": ">=20" },
+  "keywords": ["servicenow", "integration-hub", "rest-api", "scripted-rest", "transform-map", "workday", "user-provisioning"],
+  "author": "Gowthami Petakamsetti",
+  "license": "MIT"
+}
