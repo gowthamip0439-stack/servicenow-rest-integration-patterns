@@ -1,0 +1,98 @@
+[
+  {
+    "employee_number": "E1000",
+    "first_name": "Avery",
+    "last_name": "Stone",
+    "email": "avery.stone@example.com",
+    "phone": "+15550100000",
+    "title": "Analyst",
+    "department": "Claims Operations",
+    "location": "ATL-01",
+    "manager_employee_number": "E1002",
+    "active": true
+  },
+  {
+    "employee_number": "E1001",
+    "first_name": "Blake",
+    "last_name": "Rivers",
+    "email": "blake.rivers@example.com",
+    "phone": "+15550100001",
+    "title": "Junior Engineer",
+    "department": "IT Service Desk",
+    "location": "DAL-02",
+    "manager_employee_number": "E1002",
+    "active": true
+  },
+  {
+    "employee_number": "E1002",
+    "first_name": "Casey",
+    "last_name": "Hale",
+    "email": "casey.hale@example.com",
+    "phone": "+15550100002",
+    "title": "Manager",
+    "department": "Finance",
+    "location": "REMOTE",
+    "manager_employee_number": "",
+    "active": true
+  },
+  {
+    "employee_number": "E1003",
+    "first_name": "Drew",
+    "last_name": "Brooks",
+    "email": "drew.brooks@example.com",
+    "phone": "+15550100003",
+    "title": "Specialist",
+    "department": "Member Services",
+    "location": "ATL-01",
+    "manager_employee_number": "E1002",
+    "active": true
+  },
+  {
+    "employee_number": "E1005",
+    "first_name": "Finley",
+    "last_name": "Frost",
+    "email": "finley.frost@example.com",
+    "phone": "+15550100005",
+    "title": "Engineer",
+    "department": "IT Service Desk",
+    "location": "REMOTE",
+    "manager_employee_number": "E1002",
+    "active": true
+  },
+  {
+    "employee_number": "E1007",
+    "first_name": "Harper",
+    "last_name": "Reed",
+    "email": "harper.reed@example.com",
+    "phone": "+15550100007",
+    "title": "Specialist",
+    "department": "Member Services",
+    "location": "DAL-02",
+    "manager_employee_number": "E1002",
+    "active": true
+  },
+  {
+    "employee_number": "E1008",
+    "first_name": "Indigo",
+    "last_name": "Shaw",
+    "email": "indigo.shaw@example.com",
+    "phone": "+15550100008",
+    "title": "Analyst",
+    "department": "Claims Operations",
+    "location": "REMOTE",
+    "manager_employee_number": "E1002",
+    "active": true
+  },
+  {
+    "employee_number": "E0999",
+    "first_name": "Former",
+    "last_name": "Worker",
+    "email": "former.worker@example.com",
+    "phone": "",
+    "title": "Analyst",
+    "department": "Finance",
+    "location": "ATL-01",
+    "manager_employee_number": "",
+    "active": true
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "worker_id": "E1000",
+    "legal_name": {
+      "first": "Avery",
+      "last": "Stone"
+    },
+    "work_email": "avery.stone@example.com",
+    "work_phone": "(555) 010-0000",
+    "job_title": "Analyst",
+    "department": "Claims Operations",
+    "location_code": "ATL-01",
+    "manager_id": "E1002",
+    "employment_status": "active"
+  },
+  {
+    "worker_id": "E1001",
+    "legal_name": {
+      "first": "Blake",
+      "last": "Rivers"
+    },
+    "work_email": "blake.rivers@example.com",
+    "work_phone": "(555) 010-0001",
+    "job_title": "Engineer",
+    "department": "IT Service Desk",
+    "location_code": "DAL-02",
+    "manager_id": "E1002",
+    "employment_status": "active"
+  },
+  {
+    "worker_id": "E1002",
+    "legal_name": {
+      "first": "Casey",
+      "last": "Hale"
+    },
+    "work_email": "casey.hale@example.com",
+    "work_phone": "(555) 010-0002",
+    "job_title": "Manager",
+    "department": "Finance",
+    "location_code": "REMOTE",
+    "manager_id": "",
+    "employment_status": "active"
+  },
+  {
+    "worker_id": "E1003",
+    "legal_name": {
+      "first": "Drew",
+      "last": "Brooks"
+    },
+    "work_email": "drew.brooks@example.com",
+    "work_phone": "(555) 010-0003",
+    "job_title": "Specialist",
+    "department": "Member Services",
+    "location_code": "ATL-01",
+    "manager_id": "E1002",
+    "employment_status": "active"
+  },
+  {
+    "worker_id": "E1004",
+    "legal_name": {
+      "first": "Emery",
+      "last": "Lane"
+    },
+    "work_email": "emery.lane@example.com",
+    "work_phone": "(555) 010-0004",
+    "job_title": "Analyst",
+    "department": "Claims Operations",
+    "location_code": "DAL-02",
+    "manager_id": "E1002",
+    "employment_status": "active",
+    "preferred_name": {
+      "first": "Em"
+    }
+  },
+  {
+    "worker_id": "E1005",
+    "legal_name": {
+      "first": "Finley",
+      "last": "Frost"
+    },
+    "work_email": "finley.frost@example.com",
+    "work_phone": "(555) 010-0005",
+    "job_title": "Engineer",
+    "department": "IT Service Desk",
+    "location_code": "REMOTE",
+    "manager_id": "E1002",
+    "employment_status": "active"
+  },
+  {
+    "worker_id": "E1006",
+    "legal_name": {
+      "first": "Gray",
+      "last": "Wells"
+    },
+    "work_email": "gray.wells@example.com",
+    "work_phone": "(555) 010-0006",
+    "job_title": "Manager",
+    "department": "Finance",
+    "location_code": "ATL-01",
+    "manager_id": "E1002",
+    "employment_status": "active"
+  },
+  {
+    "worker_id": "E1007",
+    "legal_name": {
+      "first": "Harper",
+      "last": "Reed"
+    },
+    "work_email": "harper.reed@example.com",
+    "work_phone": "(555) 010-0007",
+    "job_title": "Specialist",
+    "department": "Member Services",
+    "location_code": "DAL-02",
+    "manager_id": "E1002",
+    "employment_status": "terminated"
+  },
+  {
+    "worker_id": "E1008",
+    "legal_name": {
+      "first": "Indigo",
+      "last": "Shaw"
+    },
+    "work_email": "indigo.shaw@example.com",
+    "work_phone": "(555) 010-0008",
+    "job_title": "Analyst",
+    "department": "Claims Operations",
+    "location_code": "REMOTE",
+    "manager_id": "E1002",
+    "employment_status": "active"
+  },
+  {
+    "worker_id": "E1009",
+    "legal_name": {
+      "first": "Jules",
+      "last": "Vale"
+    },
+    "work_email": "not-an-email",
+    "work_phone": "(555) 010-0009",
+    "job_title": "Engineer",
+    "department": "IT Service Desk",
+    "location_code": "ATL-01",
+    "manager_id": "E1002",
+    "employment_status": "active"
+  },
+  {
+    "worker_id": "E1010",
+    "legal_name": {
+      "first": "Kai",
+      "last": "North"
+    },
+    "work_email": "kai.north@example.com",
+    "work_phone": "(555) 010-0010",
+    "job_title": "Manager",
+    "department": "Finance",
+    "location_code": "DAL-02",
+    "manager_id": "E9999",
+    "employment_status": "active"
+  },
+  {
+    "worker_id": "E1011",
+    "legal_name": {
+      "first": "Logan",
+      "last": "Cole"
+    },
+    "work_email": "logan.cole@example.com",
+    "work_phone": "(555) 010-0011",
+    "job_title": "Specialist",
+    "department": "Member Services",
+    "location_code": "REMOTE",
+    "manager_id": "E1002",
+    "employment_status": "active"
+  },
+  {
+    "worker_id": "",
+    "legal_name": {
+      "first": "No",
+      "last": "Id"
+    },
+    "work_email": "no.id@example.com",
+    "employment_status": "active"
+  }
+]
