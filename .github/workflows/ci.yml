@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node: [20, 22]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - run: npm test
+      - name: End-to-end dry run against mock API
+        run: |
+          node src/mockHrServer.js &
+          sleep 1
+          HR_API_BASE_URL=http://localhost:4010 HR_API_TOKEN=demo-token node src/syncJob.js > plan.json
+          node -e "const p=require('./plan.json'); if(p.summary.fetched!==13) process.exit(1)"
