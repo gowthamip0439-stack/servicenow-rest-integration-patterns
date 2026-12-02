@@ -1,0 +1,104 @@
+{
+  "summary": {
+    "fetched": 13,
+    "skipped": 2,
+    "create": 4,
+    "update": 2,
+    "deactivate": 1,
+    "unchanged": 5,
+    "warnings": 1
+  },
+  "plan": {
+    "create": [
+      {
+        "employee_number": "E1004",
+        "user_name": "emery.lane",
+        "first_name": "Em",
+        "last_name": "Lane",
+        "email": "emery.lane@example.com",
+        "phone": "+15550100004",
+        "title": "Analyst",
+        "department": "Claims Operations",
+        "location": "DAL-02",
+        "manager_employee_number": "E1002",
+        "active": true
+      },
+      {
+        "employee_number": "E1006",
+        "user_name": "gray.wells",
+        "first_name": "Gray",
+        "last_name": "Wells",
+        "email": "gray.wells@example.com",
+        "phone": "+15550100006",
+        "title": "Manager",
+        "department": "Finance",
+        "location": "ATL-01",
+        "manager_employee_number": "E1002",
+        "active": true
+      },
+      {
+        "employee_number": "E1010",
+        "user_name": "kai.north",
+        "first_name": "Kai",
+        "last_name": "North",
+        "email": "kai.north@example.com",
+        "phone": "+15550100010",
+        "title": "Manager",
+        "department": "Finance",
+        "location": "DAL-02",
+        "manager_employee_number": "",
+        "active": true
+      },
+      {
+        "employee_number": "E1011",
+        "user_name": "logan.cole",
+        "first_name": "Logan",
+        "last_name": "Cole",
+        "email": "logan.cole@example.com",
+        "phone": "+15550100011",
+        "title": "Specialist",
+        "department": "Member Services",
+        "location": "REMOTE",
+        "manager_employee_number": "E1002",
+        "active": true
+      }
+    ],
+    "update": [
+      {
+        "employee_number": "E1001",
+        "changes": {
+          "title": {
+            "from": "Junior Engineer",
+            "to": "Engineer"
+          }
+        }
+      },
+      {
+        "employee_number": "E1007",
+        "changes": {
+          "active": {
+            "from": true,
+            "to": false
+          }
+        }
+      }
+    ],
+    "deactivate": [
+      "E0999"
+    ],
+    "unchanged": 5,
+    "warnings": [
+      "manager E9999 for E1010 not found; manager left blank"
+    ]
+  },
+  "skipped": [
+    {
+      "worker_id": "E1009",
+      "reason": "invalid work_email \"not-an-email\""
+    },
+    {
+      "worker_id": "",
+      "reason": "missing worker_id (coalesce field)"
+    }
+  ]
+}
